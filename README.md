@@ -33,7 +33,6 @@ Para comenzar, dentro de la carpeta *src* y abra la clase `Coffee` que se propor
 * Hay un constructor parametrizado con tres argumentos. Este asigna dichos valores a los atributos correspondientes y luego llama al método `setCaffeineLevel()`. Esto asegura que el nivel de cafeína se establezca según el tueste elegido.
 
 > **Recuerde**
->
 > * Los métodos se pueden llamar dentro de otros métodos. 
 > * Un constructor también es un método, ¡aunque es un poco especial! 
 > * El método `setCaffeineLevel()` comprueba el valor del atributo roast usando una declaración `if-else if` y asigna el valor apropiado al atributo caffeineLevel.
@@ -43,11 +42,11 @@ Para comenzar, dentro de la carpeta *src* y abra la clase `Coffee` que se propor
 
 Despues de analizar y entender la clase `Coffee`, el siguiente paso consiste crear subclases para tipos de café específicos. Estas subclases deben heredar los atributos y métodos de la clase `Coffee` y tener sus propios detalles únicos.
 
-**Paso 1: Crear la subclase `Espresso`**
+#### Paso 1: Crear la subclase `Espresso`
 
 El espresso es un shot de café concentrado que se prepara forzando agua caliente a través de granos finamente molidos a alta presión. Y se sirve en porciones individuales llamadas *shots*. Debes representar esto como un atributo de la clase Espresso.
 
-¡Es hora de empezar a programar!
+**¡Es hora de empezar a programar!**
 
 - [ ] **TODO 1**: Crea una nueva clase llamada `Espresso`.
 - [ ] **TODO 2**: Haz que `Espresso` herede de la clase Coffee usando la palabra clave extends.
@@ -79,5 +78,33 @@ public class Espresso {
     // TODO 7: define a method to print a message about the number of servings, cost per serving, and total bill
 }
 ```
+
+#### Paso 2: Usa la clase `CoffeeMachine` para preparar un espresso virtual
+
+Abre la clase CoffeeMachine proporcionada y completa las siguientes tareas mencionadas como comentarios TODO dentro del método main().
+
+**¡Es hora de empezar a programar!**
+- [ ] **TODO 8**: Crea un objeto de la clase Espresso usando el constructor parametrizado. Utiliza las variables ya declaradas como argumentos (en el orden correcto).
+   - Por ejemplo:
+     
+     ```java
+     Espresso myEspresso = new Espresso(espressoName, espressoRoast, espressoPrice, numberOfShots);
+     ```
+- [ ] **TODO 9**: Llama al método ```grindBeans()``` en tu objeto Espresso usando el operador punto.
+- [ ] **TODO 10**: Llama al método ```brewCoffee()``` en tu objeto Espresso usando el operador punto.
+- [ ] **TODO 11**: Llama al método ```printInfo()``` en tu objeto Espresso usando el operador punto.
+- [ ] **TODO 12**: Llama al método ```printEspressoDetails()``` en tu objeto Espresso usando el operador punto.
+
+#### Pause y comprueba
+
+Antes de pasar a la siguiente tarea, asegúrese de que su código compile correctamente.
+
+Para ello, ejecute el código usando el IDE. Hasta ahora, solo ha creado la clase `Espresso` y su objeto. Puede probar su clase Espresso ejecutando `CoffeeMachine` y seleccionando la opción de Espresso.
+
+¿Puede crear un objeto `Espresso` con diferentes tuestes y número de shots?
+
+¿El resultado de `printEspressoDetails()` refleja con precisión el costo por porción y la cuenta total?
+
+Asegúrese de probar todas las opciones de espresso, como elegir diferentes tuestes y el número de porciones.
 
 
