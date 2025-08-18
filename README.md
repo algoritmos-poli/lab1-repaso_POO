@@ -39,3 +39,45 @@ Para comenzar, dentro de la carpeta *src* y abra la clase `Coffee` que se propor
 > * El método `setCaffeineLevel()` comprueba el valor del atributo roast usando una declaración `if-else if` y asigna el valor apropiado al atributo caffeineLevel.
 > * Los métodos `grindBeans()` y `brewCoffee()` simulan la preparación del café, y el método `printInfo()` está definido para imprimir el nombre, el tueste y el nivel de cafeína del café de manera formateada.
 
+### Tarea 2 - ¡Crea la subclase `Espresso` y prepara una taza virtual!
+
+Despues de analizar y entender la clase `Coffee`, el siguiente paso consiste crear subclases para tipos de café específicos. Estas subclases deben heredar los atributos y métodos de la clase `Coffee` y tener sus propios detalles únicos.
+
+**Paso 1: Crear la subclase `Espresso`**
+
+El espresso es un shot de café concentrado que se prepara forzando agua caliente a través de granos finamente molidos a alta presión. Y se sirve en porciones individuales llamadas *shots*. Debes representar esto como un atributo de la clase Espresso.
+
+¡Es hora de empezar a programar!
+
+- [ ] **TODO 1**: Crea una nueva clase llamada `Espresso`.
+- [ ] **TODO 2**: Haz que `Espresso` herede de la clase Coffee usando la palabra clave extends.
+- [ ] **TODO 3**: Agrega un atributo de tipo `int` llamado `numberOfShots` para almacenar el número de porciones de este espresso.
+- [ ] **TODO 4**: Crea un constructor parametrizado con cuatro argumentos: `name`, `roast`, `price` y `numberOfShots`.
+- [ ] **TODO 5**: Usa `super` para llamar al constructor de la clase `Coffee` y establecer el nombre (`name`), el tueste (`roast`) y el precio (`price`).
+- [ ] **TODO 6**: Inicializa `numberOfShots` usando this.
+- [ ] **TODO 7**: Define un nuevo método llamado `printEspressoDetails()` dentro de la clase `Espresso`. Este método debe imprimir un mensaje sobre el número de porciones que el usuario ordena, el costo por porción y su cuenta total. 
+  - Por ejemplo: `"You asked for 3 servings! Every serving of Espresso costs 2.5$. Your total bill is 7.5$"`.
+
+Aquí tiene el esqueleto del código para la clase con comentarios para guiarte:
+
+```java
+// TODO 2: inherit from Coffee using the extends keyword
+public class Espresso {
+
+
+    // TODO 3: declare an attribute to store the number of shots (int)
+   
+    // TODO 4: constructor to initialize all attributes
+    public Espresso(String name, String roast, double price, int numberOfShots) {
+        // TODO 5: use super to call the Coffee constructor
+
+
+        // TODO 6: initialize numberOfShots using this
+    }
+
+
+    // TODO 7: define a method to print a message about the number of servings, cost per serving, and total bill
+}
+```
+
+
