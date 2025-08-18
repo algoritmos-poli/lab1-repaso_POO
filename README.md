@@ -30,15 +30,12 @@ Para comenzar, dentro de la carpeta *src* y abra la clase `Coffee` que se propor
   * **`roast`**: un `String` que representa qué tan fuerte debe ser el café, por ejemplo, "medio".
   * **`caffeineLevelInMg`**: un `int` que almacena el nivel de cafeína en miligramos, pero su valor se calcula en función del tueste. Por ejemplo, si se selecciona un tueste medio, el nivel de cafeína sería de 50 mg.
   * **`price`**: un `double` que representa el precio del café en dólares (por ejemplo, 3.45).
+* Hay un constructor parametrizado con tres argumentos. Este asigna dichos valores a los atributos correspondientes y luego llama al método `setCaffeineLevel()`. Esto asegura que el nivel de cafeína se establezca según el tueste elegido.
 
-Hay un constructor parametrizado con tres argumentos. Este asigna dichos valores a los atributos correspondientes y luego llama al método setCaffeineLevel(). Esto asegura que el nivel de cafeína se establezca según el tueste elegido.
+> **Recuerde**
+>
+> * Los métodos se pueden llamar dentro de otros métodos. 
+> * Un constructor también es un método, ¡aunque es un poco especial! 
+> * El método `setCaffeineLevel()` comprueba el valor del atributo roast usando una declaración `if-else if` y asigna el valor apropiado al atributo caffeineLevel.
+> * Los métodos `grindBeans()` y `brewCoffee()` simulan la preparación del café, y el método `printInfo()` está definido para imprimir el nombre, el tueste y el nivel de cafeína del café de manera formateada.
 
-Recuerda
-
-Los métodos se pueden llamar dentro de otros métodos. ¡Después de todo, has estado llamando a todos tus métodos dentro del método main()!
-
-Un constructor también es un método, ¡aunque es un poco especial! (para recordarlo, puedes consultar Constructores: Instanciando Objetos con Diferentes Estados).
-
-El método setCaffeineLevel() comprueba el valor del atributo roast usando una declaración if-else if y asigna el valor apropiado al atributo caffeineLevel.
-
-Los métodos grindBeans() y brewCoffee() simulan la preparación del café, y el método printInfo() está definido para imprimir el nombre, el tueste y el nivel de cafeína del café de manera formateada.
